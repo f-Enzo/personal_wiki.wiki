@@ -77,10 +77,6 @@ Push to Bitbucket:
 ```sh
 git push bitbucket main
 ```
-Push to both remotes:
-```sh
-git push --all
-```
 Fetch from both remotes:
 ```sh
 git fetch --all
