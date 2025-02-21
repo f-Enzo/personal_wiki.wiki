@@ -61,6 +61,35 @@ git push origin feature-branch
 Create a Pull Request on GitHub.
 
 ## 5. Advanced Usage
+### Multiple Remote Repositories
+You can work with multiple remotes, for example, a personal GitHub repository and a team repository on Bitbucket.
+
+Add multiple remotes:
+```sh
+git remote add github git@github.com:your-username/my-project.git
+git remote add bitbucket git@bitbucket.org:team-name/my-project.git
+```
+Push to GitHub:
+```sh
+git push github main
+```
+Push to Bitbucket:
+```sh
+git push bitbucket main
+```
+Push to both repository:
+```sh
+git push --all
+```
+Fetch from both remotes:
+```sh
+git fetch --all
+```
+Set a default remote for pushing:
+```sh
+git remote set-url --push origin git@github.com:your-username/my-project.git
+```
+
 ### Rebasing
 Synchronize with the latest main branch:
 ```sh
