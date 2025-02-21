@@ -77,7 +77,7 @@ Push to Bitbucket:
 ```sh
 git push bitbucket main
 ```
-Push to both repository:
+Push to both remotes:
 ```sh
 git push --all
 ```
